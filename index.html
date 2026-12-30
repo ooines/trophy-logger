@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Caveman's Trophy Logger</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8f9f7;
+      --fg: #1b1f1c;
+      --muted: #4b554e;
+      --card: #ffffff;
+      --border: #d9e0da;
+      --accent: #3d5a45;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121614;
+        --fg: #e8ede9;
+        --muted: #a6b2a9;
+        --card: #1a201d;
+        --border: #2c3630;
+        --accent: #8ab496;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+      margin: 0;
+      padding: 2rem 1rem;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+    }
+    h1 { margin-top: 0; font-size: 1.75rem; }
+    h2 { margin-top: 1.75rem; font-size: 1.15rem; color: var(--accent); }
+    p, li { color: var(--fg); }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.5rem; }
+    a { color: var(--accent); }
+    code { font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — Caveman's Trophy Logger</h1>
+    <p class="meta">Effective date: December 25, 2026 · App package: <code>com.trophylogger</code></p>
+
+    <p>Caveman's Trophy Logger is an Android app for keeping a personal logbook of fishing catches and hunting harvests. Your privacy is built into the app's design: the developer operates no servers for the app, and the app does not collect, transmit, sell, or share your personal data with the developer. There are no user accounts, no analytics, no advertising, no crash-reporting services, and no tracking of any kind.</p>
+
+    <h2>1. Data Stored on Your Device</h2>
+    <p>All trophy entries (such as species, weight, length, date, equipment, place name, GPS coordinates, and notes), photos, saved equipment, and app preferences (language, units, and logger mode) are stored exclusively in app-private storage on your device. Android cloud backup and device-to-device transfer are disabled for the app (<code>allowBackup="false"</code>). You can delete individual entries in the app or uninstall the app at any time to remove this data.</p>
+
+    <h2>2. Location</h2>
+    <ul>
+      <li><strong>Permissions:</strong> <code>ACCESS_FINE_LOCATION</code> and <code>ACCESS_COARSE_LOCATION</code> are used only when you choose to add your current position to an entry ("Use current GPS"). Location can also come from the GPS tag in a photo you select, or from a point you pick on the map. Location is never accessed in the background.</li>
+      <li><strong>On-device only:</strong> Saved coordinates stay on your device. They are never sent to the developer.</li>
+      <li><strong>Sharing:</strong> Shared trophy cards never include GPS coordinates, and default PDF reports omit them.</li>
+    </ul>
+
+    <h2>3. Camera and File Access</h2>
+    <ul>
+      <li><strong>Camera</strong> (<code>CAMERA</code>): Used only when you choose to photograph a catch or harvest inside the app. Photos are saved only to your device.</li>
+      <li><strong>Photos:</strong> When you choose an existing photo, the app uses the Android system photo picker and only receives the photo you select.</li>
+      <li><strong>File Picker (Import / Export):</strong> Used only when you choose to export a PDF report, share a trophy card, or export/import a local ZIP backup. The app only accesses the specific files or destinations you select. If you save a backup or PDF to Google Drive, Dropbox, or another app, that is your own choice in the system picker or share sheet.</li>
+    </ul>
+
+    <h2>4. Internet and Map Tiles</h2>
+    <p>The app declares the <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, and <code>ACCESS_WIFI_STATE</code> permissions. These are used only to display the map (OpenStreetMap via the OsmDroid library) when you view the map or pick a location. When the map is shown and your device is online, the app downloads map tiles from OpenStreetMap tile servers. Like any web request, those servers receive your device's IP address, the map area (tile coordinates) being viewed, and the app's user agent (<code>TrophyLogger/&lt;version&gt;</code>). Your saved GPS coordinates are not sent as part of these requests. Downloaded tiles may be cached on your device. OpenStreetMap's handling of requests is governed by the <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation privacy policy</a>. The map can be switched to offline mode, and all other features work without a network connection.</p>
+    <p>The app makes no other network requests. It contains no analytics, crash reporting, advertising, or telemetry, and it never contacts servers operated by the developer.</p>
+    <p>Other permissions in the app are <code>WAKE_LOCK</code> and <code>RECEIVE_BOOT_COMPLETED</code>, which are added by the AndroidX WorkManager library used for background image maintenance on the device, and an app-internal signature permission used by AndroidX. None of these involve network access or data sharing.</p>
+
+    <h2>5. External Links</h2>
+    <p>The app contains an optional "Buy me a coffee" link to the developer's Buy Me a Coffee page (<a href="https://buymeacoffee.com/oivoi">https://buymeacoffee.com/oivoi</a>). If you choose to tap that link, it opens in your device's web browser and is governed by Buy Me a Coffee's own privacy policy. The link is voluntary and unlocks no features in the app.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>Caveman's Trophy Logger does not knowingly collect any personal information from anyone, including children under 13.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>If this privacy policy is updated in the future, the revised version will be posted on this page with an updated effective date.</p>
+
+    <h2>8. Contact</h2>
+    <p>If you have any questions about this privacy policy, you can contact the developer at <a href="mailto:ooines@yahoo.com">ooines@yahoo.com</a>.</p>
+  </main>
+</body>
+</html>
